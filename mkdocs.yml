@@ -1,0 +1,79 @@
+site_name: cTopo
+site_description: Tools for analyzing the chemical space of coordination-complex ligands
+site_author: Ivan Yu. Chernyshov
+repo_url: https://github.com/IvanChernyshov/cTopo
+repo_name: IvanChernyshov/cTopo
+site_url: https://ivanchernyshov.github.io/cTopo/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - Concepts:
+      - concepts/index.md
+      - Denticity → topology → skeleton → ligand: concepts/hierarchy.md
+      - Skeleton: concepts/skeleton.md
+      - Topology: concepts/topology.md
+      - Atom roles: concepts/atom_roles.md
+      - Complex encoding: concepts/complex_encoding.md
+  - Tutorials:
+      - tutorials/index.md
+      - 00. Overview: tutorials/00_overview.ipynb
+      - 01. Ligand basics: tutorials/01_ligand_basics.ipynb
+      - 02. Skeleton and topology: tutorials/02_skeleton_topology.ipynb
+      - 03. Dataset hierarchy and HTML: tutorials/03_dataset_tree_reports.ipynb
+      - 04. Role-aware fingerprints: tutorials/04_role_aware_fingerprints.ipynb
+      - 05. Complexes and extraction: tutorials/05_complexes_and_extraction.ipynb
+  - API reference:
+      - reference/index.md
+      - Top-level API: reference/api.md
+      - Core: reference/core.md
+      - Topology & visuals: reference/topology_visuals.md
+      - Fingerprints: reference/descriptors.md
+      - Trees & fragments: reference/trees_fragments.md
+  - Building docs: building_docs.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
+  - autorefs
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+            show_source: false
+            show_root_heading: true
+            show_root_toc_entry: false
+            merge_init_into_class: true
+  - mkdocs-jupyter:
+      execute: false
+      include_source: true
+      ignore_h1_titles: true
+
+watch:
+  - src
+  - docs

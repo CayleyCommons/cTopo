@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctopo"
+authors = [
+    {name = "Ivan Yu. Chernyshov", email = "ivan.chernyshoff@gmail.com"},
+    {name = "Nina V. Gubina", email = "nina.gubina2000@gmail.com"}
+]
+maintainers = [
+    {name = "Ivan Yu. Chernyshov", email = "ivan.chernyshoff@gmail.com"}
+]
+description = "Essential tools for analyzing the chemical space of metal complex ligands"
+readme = {file = "README.md", content-type = "text/markdown"}
+license = {file = "LICENSE.md"}
+keywords = ["metal complex", "ligand", "chemical space", "chemoinformatics"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = [
+  "rdkit",
+  "networkx"
+]
+requires-python = ">= 3.10"
+dynamic = ["version"]
+
+[project.urls]
+documentation = "https://ivanchernyshov.github.io/cTopo/"
+repository = "https://github.com/IvanChernyshov/cTopo.git"
+issues = "https://github.com/IvanChernyshov/cTopo/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = {attr = "ctopo.__version__"}
+
+
