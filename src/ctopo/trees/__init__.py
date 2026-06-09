@@ -6,9 +6,9 @@ This package provides two layers:
   of `ctopo.core.ligand.Ligand` objects. The hierarchy is defined by a sequence of
   `LevelSpec` entries (e.g. denticity -> topology -> skeleton -> ligand leaves).
 
-- `ctopo.trees.html`: render such a tree into a simple self-contained HTML document
-  suitable for quick interactive browsing in a web browser (collapsible nodes, scrollable
-  children lists).
+- `ctopo.trees.html`: render such a tree into a D3-based HTML document suitable
+  for interactive browsing in a web browser (collapsible nodes, scrollable child
+  columns, ligand-count badges, and ligand pop-ups).
 
 The tree graph produced by `build_ligand_tree` is intended to be reusable:
 you can export it to JSON, compute statistics, or render it with other front-ends.

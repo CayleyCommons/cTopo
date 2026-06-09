@@ -4,7 +4,7 @@ The package centers around graph-based representations of ligands and complexes
 derived from RDKit molecules and converted to NetworkX graphs.
 """
 
-__version__ = '0.1.0'
+__version__ = '0.1.1'
 
 
 from ctopo.core.atom_types import AtomType  # noqa: E402

@@ -373,7 +373,7 @@ def build_ligand_tree(
                         nid,
                         kind='denticity',
                         level=spec.id,
-                        label=f'DA={key}',
+                        label=f'da: {key}',
                         smiles=None,
                         svg=None,
                         leaf_count=0,
