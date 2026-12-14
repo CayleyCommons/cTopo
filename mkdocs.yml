@@ -1,9 +1,9 @@
 site_name: cTopo
 site_description: Tools for analyzing the chemical space of coordination-complex ligands
 site_author: Ivan Yu. Chernyshov
-repo_url: https://github.com/IvanChernyshov/cTopo
-repo_name: IvanChernyshov/cTopo
-site_url: https://ivanchernyshov.github.io/cTopo/
+repo_url: https://github.com/CayleyCommons/cTopo
+repo_name: CayleyCommons/cTopo
+site_url: https://cayleycommons.github.io/cTopo/
 
 theme:
   name: material
