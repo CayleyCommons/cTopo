@@ -32,9 +32,9 @@ requires-python = ">= 3.10"
 dynamic = ["version"]
 
 [project.urls]
-documentation = "https://ivanchernyshov.github.io/cTopo/"
-repository = "https://github.com/IvanChernyshov/cTopo.git"
-issues = "https://github.com/IvanChernyshov/cTopo/issues"
+documentation = "https://cayleycommons.github.io/cTopo/"
+repository = "https://github.com/CayleyCommons/cTopo.git"
+issues = "https://github.com/CayleyCommons/cTopo/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
