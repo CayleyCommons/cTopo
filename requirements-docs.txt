@@ -3,6 +3,6 @@ mkdocs-material>=9.5
 mkdocstrings[python]>=0.25
 mkdocs-autorefs>=1.2
 mkdocs-jupyter>=0.25
-pymdown-extensions>=10.8
+pymdown-extensions>=10.8,<12.2
 jupyterlab>=4.2
 nbconvert>=7.16
